@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-dotnet](https://github.com/kiyo7447/samples-dotnet/tree/main/efcore-graphql) に統合しました。今後の更新は統合先で行います。
+
 # .NET 5 Web アプリケーションのサンプル
 
 .NET 5のWebアプリケーションで、Entity Framework CoreとGraphQLを試したサンプルです。
